@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand_green">#2E7D32</color>
+    <color name="brand_green_light">#43A047</color>
+    <color name="brand_green_dark">#1B5E20</color>
+    <color name="accent_blue">#1976D2</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="background_gray">#F1F3F5</color>
+    <color name="text_gray">#757575</color>
+</resources>

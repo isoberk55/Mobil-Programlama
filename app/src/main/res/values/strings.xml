@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FuelSense Pro</string>
+    <string name="sub_title">Yolculuk Maliyet Analizi</string>
+    <string name="from_city">Nereden</string>
+    <string name="to_city">Nereye</string>
+    <string name="fuel_price_label">%s Fiyatı (₺)</string>
+    <string name="lpg_mode">LPG Kullanımı</string>
+    <string name="lpg_price_label">LPG Litre Fiyatı</string>
+    <string name="tolls_label">Ücretli Geçişler (Çoklu Seçilebilir):</string>
+    <string name="total_amount">TOPLAM TUTAR</string>
+    <string name="selected_vehicle">Seçilen Araç: %s</string>
+    <string name="search_hint">Marka veya model ara...</string>
+    <string name="category_car">Araba</string>
+    <string name="category_moto">Motor</string>
+    <string name="category_truck">Tır</string>
+</resources>
